@@ -1,0 +1,70 @@
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    margin: 0;
+    background-color: #e6e4d9;
+}
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+@media (min-width:768px) {
+    .intro-content{
+        width: 750px;
+    }
+}
+@media (min-width:992px) {
+    .intro-content{
+        width: 970px;
+    }
+}
+@media (min-width:1200px) {
+    .intro-content{
+        width: 1170px;
+    }
+}
+.form-control:focus{
+    box-shadow: none;
+}
+.product img{
+    height: 150px ;
+    object-fit: contain;  
+}
+.header-content{
+    /*background-color: #112971;*/
+    color: #365b6d;
+    text-align: center;
+}
+.intro-content{
+    width: 100%;
+    text-align: center;
+    padding-top: 3vh;
+    background-color: #e6e4d9;
+    color: #365b6d;
+}
+.intro-content h1{
+        font-family: "Bebas Neue", sans-serif;
+        font-size: 50px;
+}
+.intro-content p{
+    font-size: 25px;
+    padding: 5vh;
+    margin: 5vh;
+    padding-top: 0%;
+}
+.w-75{
+    background-color:#e6e4d9;
+    padding: 3vh;
+    margin: 3vh;
+    border-radius: 20px;
+    color: #365b6d;
+}

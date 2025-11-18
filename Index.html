@@ -1,0 +1,55 @@
+
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="js/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="js/bootstrap.min.js">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=Reem+Kufi:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>  
+    <section class="intro-content">
+        <h1>CRUD PROJECT</h1>
+        <P>CRUD PROJECT is a simple storage management system designed to help small businesses and individuals manage their inventory with ease.
+        It allows admins to add, update, edit, search, and store products in one organized platform. The goal is to make stock tracking efficient, accurate, and user-friendly.</P>      
+    </section>
+    <div class="w-75 mx-auto py-5">
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control border-0" id="proudctName" placeholder="Product Name">
+            <label for="proudctName">Product Name</label>
+        </div>
+        <div class="form-floating mb-3">
+            <input type="number" class="form-control border-0" id="proudctPrice" placeholder="Product Price">
+            <label for="proudctPrice">Product Price</label>
+        </div>
+        <div class="form-floating mb-3">
+            <input list="Categories" type="text" class="form-control border-0" id="proudctCategory" placeholder="Product Category">
+            <label for="proudctCategory">Product Category</label>
+            <datalist id="Categories">
+                <option value="TV">
+                <option value="Mobile">
+                <option value="Screens">
+                <option value=" Laptop">
+                <option value="Electronics">
+            </datalist>
+        </div>       
+        <div class="form-floating mb-3">
+            <textarea type="text" class="form-control border-0" id="proudctDescription" placeholder="Product Description"></textarea>
+            <label for="proudctDescription">Product Description</label>
+        </div>
+        <div class="form-floating mb-3">
+            <input accept="Image/*" type="file" class="form-control border-0" id="proudctImage" placeholder="Product Image">
+            <label for="proudctImage">Product Image</label>
+        </div>
+        <button id="addBtn" onclick="addProduct()" class="btn btn-info text-white">Add Product</button>
+        <button id="updateBtn" onclick="updateProduct()" class="btn btn-warning text-dark d-none">Update Product</button>
+        
+        <div class="container">
+            <input id="searchInput" oninput="searchProudct()" placeholder="Search By Name..." type="text" class="form-control my-3">
+            <div id="rowData" class="row py-5"></div>
+        </div>
+    </div>    
+    <script src="js/main.js"></script>
+</body>
+</html>
